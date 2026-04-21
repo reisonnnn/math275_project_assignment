@@ -1,12 +1,4 @@
 """
-SVD-based low-rank image compression.
-
-Implementation of the truncated Singular Value Decomposition (SVD) for
-image compression, based on the Eckart-Young-Mirsky theorem (1936).
-
-Author: Abylaikhan Seraliyev
-Course: MATH 275 - Mathematics for Artificial Intelligence
-Nazarbayev University, Spring 2026
 """
 
 import numpy as np

@@ -1,14 +1,5 @@
 """
-Reproduce the experiment reported in Progress Report 2.
 
-This script:
-  1. Loads the classic 512x512 cameraman test image.
-  2. Runs low-rank SVD compression at several ranks.
-  3. Prints a results table (storage, compression, error).
-  4. Saves two figures: visual reconstructions and the singular value
-     spectrum + error curve.
-
-Run:  python run_experiment.py
 """
 
 import numpy as np
